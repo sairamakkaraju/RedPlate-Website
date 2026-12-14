@@ -13,7 +13,7 @@
 </head>
 
 <body>
-   <!-- !Home Page -->
+     <!-- !Home Page -->
   <section id="home-page">
     <nav>
       <aside class="nav-one">
@@ -22,8 +22,8 @@
       <aside class="nav-two">
         <a href="#home-page">Home</a>
         <a href="#recipe-page">Recipes</a>
-        <a href="#favorites">Favorites</a>
-        <a href="#contact">Contact</a>
+        <a href="#favorites-page">Favorites</a>
+        <a href="#Contact-page">Contact</a>
       </aside>
     </nav>
     <header>
@@ -48,7 +48,7 @@
       <h1>All <span>Recipes</span></h1>
       <p>Filter, search, and save what excites your palate.</p>
       <div id="search-container">
-        <input type="text" placeholder="Search recipes...">
+        <input type="text" placeholder="Search recipes..." id="search-field">
         <select id="cuisines">
           <option value="NA">All Cuisines</option>
         </select>
@@ -67,6 +67,10 @@
 
     </article>
   </section>
+  <!-- !Individual Recipe -->
+    <section id="solo-recipe">
+
+   </section>
   <!-- ! Trending Page -->
   <section id="trending-page">
     <div class="trending-title">
@@ -103,12 +107,10 @@
       <p id="fav-description-info">Saved recipes live here — synced to your device.</p>
     </div>
     <div class="fav-item-section">
-      <p id="empty-icon">♥</p>
-      <p id="empty-fav-caption">No favorites yet. Tap the heart on any recipe to save it.</p>
     </div>
   </section>
   <!-- ! Footer Page -->
-  <footer>
+  <footer id="Contact-page">
     <div class="footer-links">
       <article class="footer-wrapper">
         <aside class="link-one">
@@ -123,10 +125,10 @@
         </aside>
         <aside class="link-two">
           <p>Quick Links</p>
-          <a href="#">Home</a>
-          <a href="#">Recipes</a>
-          <a href="#">Favorites</a>
-          <a href="#">Contact</a>
+           <a href="#home-page">Home</a>
+        <a href="#recipe-page">Recipes</a>
+        <a href="#favorites-page">Favorites</a>
+        <a href="#Contact-page">Contact</a>
         </aside>
         <aside class="link-three">
           <p>Contact</p>
@@ -144,6 +146,8 @@
       <p>&copy; 2026 RedPlate. Crafted with passion.</p>
     </div>
   </footer>
+  <!-- !Individual Recipe -->
+  
   <script src="./script.js"></script>
 </body>
 
